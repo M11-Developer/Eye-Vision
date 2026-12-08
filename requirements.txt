@@ -1,0 +1,4 @@
+# Tkinter provides the desktop UI; OpenCV's GUI bindings are not required.
+# The headless wheel avoids Linux libGL/Qt dependencies and works with camera/video I/O.
+opencv-python-headless>=4.8,<5
+numpy>=1.23,<3

@@ -1,0 +1,19 @@
+{
+  "developer": "محمد السيد · M-Eleven",
+  "lang": "ar",
+  "camera": 0,
+  "conf": 0.9,
+  "best": 1940,
+  "palette": "normal",
+  "names": true,
+  "skel": false,
+  "alarm_unk": true,
+  "face_t": 0.0,
+  "speed": "fast",
+  "ptz": false,
+  "phone_url": "",
+  "phone_preset": "ip_webcam",
+  "cv_threads": 2,
+  "assist_control": true,
+  "det_conf": 0.25
+}
